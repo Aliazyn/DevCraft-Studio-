@@ -152,5 +152,63 @@
                       Launch Project
                     </button>
                   )}
-                  {activeComp === "card" && (
-                    <div className={`max-w-sm bg-slate-900 border border-slate-800 p-6 ${radius === "rounded-full" ? "rounded-3xl" :
+                 {activeComp === "card" && (
+                    <div className={`max-w-sm bg-slate-900 border border-slate-800 p-6 ${radius === "rounded-full" ? "rounded-3xl" : radius} shadow-lg`}>
+                      <span className={`text-xs font-semibold uppercase tracking-wider ${t.text}`}>Featured</span>
+                      <h3 className="text-xl font-bold text-white mt-2">DevCraft Workspace</h3>
+                      <p className="text-slate-400 text-sm mt-2">
+                        Build, preview, and ship clean UI components faster with zero boilerplate.
+                      </p>
+                      <button className={`mt-4 px-4 py-2 ${t.bg} ${t.hover} text-white text-sm font-medium ${radius} transition`}>
+                        Explore Docs
+                      </button>
+                    </div>
+                  )}
+                  {activeComp === "badge" && (
+                    <span className={`inline-flex items-center gap-2 px-3 py-1 ${t.softBg} ${t.text} border ${t.border} text-xs font-semibold ${radius}`}>
+                      <span className={`w-2 h-2 rounded-full ${t.bg}`}></span>
+                      System Operational
+                    </span>
+                  )}
+                  {activeComp === "alert" && (
+                    <div className={`flex items-start gap-3 p-4 ${t.softBg} border ${t.border} ${radius === "rounded-full" ? "rounded-2xl" : radius} max-w-md`}>
+                      <div className={`w-2.5 h-2.5 mt-1.5 rounded-full ${t.bg} shrink-0`}></div>
+                      <div>
+                        <h4 className={`text-sm font-semibold ${t.text}`}>Deployment Complete</h4>
+                        <p className="text-xs text-slate-300 mt-1">Your latest build is live and passing all health checks.</p>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </div>
+
+              <div className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+                <div className="px-5 py-3 border-b border-slate-800 flex items-center justify-between">
+                  <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+                    Generated Tailwind HTML
+                  </span>
+                  <button
+                    onClick={handleCopy}
+                    className={`px-3 py-1 rounded-md text-xs font-semibold transition ${
+                      copied
+                        ? "bg-emerald-500 text-white"
+                        : "bg-slate-800 text-slate-200 hover:bg-slate-700"
+                    }`}
+                  >
+                    {copied ? "Copied!" : "Copy Code"}
+                  </button>
+                </div>
+                <pre className="p-5 text-xs md:text-sm text-sky-200 overflow-x-auto leading-relaxed">
+                  <code>{snippet}</code>
+                </pre>
+              </div>
+            </main>
+          </div>
+        </div>
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+  </script>
+</body>
+</html>
