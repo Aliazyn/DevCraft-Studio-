@@ -1,23 +1,33 @@
 # DevCraft Studio
 
-An interactive Tailwind CSS component builder that lets developers customize, preview, and copy production-ready UI components in real time.
+An interactive **Tailwind CSS UI component builder** with live text editing, dark/light surface preview, and one-click **HTML / React JSX** code export.
 
-**[Live Demo](https://aliazyn.github.io/DevCraft-Studio-/)**
+### Live Demo
+**[Launch DevCraft Studio →](https://aliazyn.github.io/DevCraft-Studio-/)**
 
-![DevCraft Studio Demo](devcraft_demo.png)
+![DevCraft Studio Preview](devcraft_demo.png)
 
-## Features
-* **4 Component Templates:** Switch live between Primary Button, Feature Card, Status Badge, and Alert Banner.
-* **Theme Customization:** Toggle accent colors (`Sky`, `Emerald`, `Violet`, `Rose`) and border radius (`Sharp`, `Medium`, `Pill`) with instant visual feedback.
-* **One-Click Code Export:** Generates clean Tailwind HTML matching the active configuration and copies it straight to the clipboard.
-* **Zero-Setup Deployment:** Runs as a single-file React 18 + Tailwind CSS app hosted directly on GitHub Pages.
+---
 
-## Tech Stack
-* React 18 (via CDN)
-* Tailwind CSS
-* Babel Standalone (in-browser JSX)
-* GitHub Pages
+### Features
+* **6 Ready-to-Use Components:** Primary Button, Feature Card, Pricing Card, KPI Stat Card, Status Badge, and Alert Banner.
+* **Live Text Editor:** Customize headings, descriptions, and button labels in real time.
+* **Visual Styling Controls:** Switch accent colors (`Sky`, `Emerald`, `Violet`, `Rose`, `Amber`), border radius (`Sharp`, `Medium`, `Soft`, `Pill`), and padding/size (`Compact`, `Normal`, `Spacious`).
+* **Dark / Light Preview Toggle:** Test contrast on both dark and light surfaces.
+* **HTML & React JSX Export:** Toggle between `class="..."` and `className="..."` and copy the generated snippet in one click.
 
-## Running Locally
-1. Clone or download this repository.
-2. Open `index.html` in any modern web browser.
+---
+
+### Tech Stack
+* **React 18** (via CDN)
+* **Tailwind CSS**
+* **Babel Standalone**
+* **GitHub Pages** (zero-setup static hosting)
+
+---
+
+### Quick Start (Local)
+No build step or `npm install` required:
+1. Clone this repository:
+   ```bash
+   git clone [https://github.com/Aliazyn/DevCraft-Studio-.git](https://github.com/Aliazyn/DevCraft-Studio-.git)
